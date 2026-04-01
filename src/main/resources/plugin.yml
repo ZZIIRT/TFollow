@@ -1,0 +1,19 @@
+name: TFollow
+version: '${project.version}'
+main: org.example.ZZ.tFollow.TFollow
+api-version: '1.21'
+description: Cross-server player tracking plugin
+
+commands:
+  follow:
+    description: Начать слежку за игроком
+    usage: /follow <ник>
+  unfollow:
+    description: Прекратить слежку за игроком
+    usage: /unfollow <ник>
+  unfollowall:
+    description: Очистить весь список слежки
+    usage: /unfollowall
+  follows:
+    description: Открыть меню отслеживаемых игроков
+    usage: /follows
